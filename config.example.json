@@ -1,0 +1,366 @@
+{
+  "search": {
+    "keywords": "Frontend Developer React",
+    "location": "India",
+    "easyApplyOnly": true,
+    "datePosted": "past-week"
+  },
+  "limits": {
+    "maxApplicationsPerRun": 10,
+    "searchPagesToScan": 4,
+    "minDelaySeconds": 8,
+    "maxDelaySeconds": 20
+  },
+  "resume": {
+    "defaultPath": "./default-resume.pdf"
+  },
+  "dryRun": true,
+  "answers": {
+    "yearsOfExperience": "YOUR_YEARS_OF_EXPERIENCE",
+    "requireSponsorship": "No",
+    "noticePeriodDays": "YOUR_NOTICE_PERIOD_DAYS",
+    "highestEducationLevel": "bachelor's degree",
+    "textRules": [
+      {
+        "keywords": [
+          "current",
+          "ctc"
+        ],
+        "value": "YOUR_CURRENT_CTC"
+      },
+      {
+        "keywords": [
+          "current",
+          "salary"
+        ],
+        "value": "YOUR_CURRENT_CTC"
+      },
+      {
+        "keywords": [
+          "current",
+          "compensation"
+        ],
+        "value": "YOUR_CURRENT_CTC"
+      },
+      {
+        "keywords": [
+          "ectc"
+        ],
+        "value": "YOUR_EXPECTED_CTC"
+      },
+      {
+        "keywords": [
+          "expected",
+          "ctc"
+        ],
+        "value": "YOUR_EXPECTED_CTC"
+      },
+      {
+        "keywords": [
+          "expected",
+          "salary"
+        ],
+        "value": "YOUR_EXPECTED_CTC"
+      },
+      {
+        "keywords": [
+          "expected",
+          "compensation"
+        ],
+        "value": "YOUR_EXPECTED_CTC"
+      },
+      {
+        "keywords": [
+          "desired",
+          "salary"
+        ],
+        "value": "YOUR_EXPECTED_CTC"
+      },
+      {
+        "keywords": [
+          "salary",
+          "expectation"
+        ],
+        "value": "YOUR_EXPECTED_CTC"
+      },
+      {
+        "keywords": [
+          "notice",
+          "period"
+        ],
+        "value": "YOUR_NOTICE_PERIOD_DAYS"
+      },
+      {
+        "keywords": [
+          "days",
+          "join"
+        ],
+        "value": "YOUR_NOTICE_PERIOD_DAYS"
+      },
+      {
+        "keywords": [
+          "when",
+          "start"
+        ],
+        "value": "YOUR_NOTICE_PERIOD_DAYS"
+      },
+      {
+        "keywords": [
+          "available",
+          "start"
+        ],
+        "value": "YOUR_NOTICE_PERIOD_DAYS"
+      },
+      {
+        "keywords": [
+          "year of graduation"
+        ],
+        "value": "YOUR_GRADUATION_YEAR"
+      },
+      {
+        "keywords": [
+          "graduation",
+          "year"
+        ],
+        "value": "YOUR_GRADUATION_YEAR"
+      },
+      {
+        "keywords": [
+          "passing",
+          "year"
+        ],
+        "value": "YOUR_GRADUATION_YEAR"
+      },
+      {
+        "keywords": [
+          "gpa"
+        ],
+        "value": "YOUR_CGPA"
+      },
+      {
+        "keywords": [
+          "cgpa"
+        ],
+        "value": "YOUR_CGPA"
+      },
+      {
+        "keywords": [
+          "percentage",
+          "graduation"
+        ],
+        "value": "YOUR_GRADUATION_PERCENTAGE"
+      },
+      {
+        "keywords": [
+          "current",
+          "location"
+        ],
+        "value": "YOUR_CITY, YOUR_STATE, YOUR_COUNTRY"
+      },
+      {
+        "keywords": [
+          "current",
+          "city"
+        ],
+        "value": "YOUR_CITY"
+      },
+      {
+        "keywords": [
+          "preferred",
+          "location"
+        ],
+        "value": "YOUR_CITY, YOUR_STATE, YOUR_COUNTRY"
+      },
+      {
+        "keywords": [
+          "total",
+          "experience"
+        ],
+        "value": "YOUR_YEARS_OF_EXPERIENCE"
+      },
+      {
+        "keywords": [
+          "years",
+          "experience"
+        ],
+        "value": "YOUR_YEARS_OF_EXPERIENCE"
+      },
+      {
+        "keywords": [
+          "how many years"
+        ],
+        "value": "YOUR_YEARS_OF_EXPERIENCE"
+      }
+    ],
+    "yesNoRules": [
+      {
+        "keywords": [
+          "relocat"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "product",
+          "start"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "onsite"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "on-site"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "on site"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "hybrid"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "work from office"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "commut"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "authorized to work"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "legally authorized"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "eligible to work"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "right to work"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "require sponsorship"
+        ],
+        "answer": "no"
+      },
+      {
+        "keywords": [
+          "need sponsorship"
+        ],
+        "answer": "no"
+      },
+      {
+        "keywords": [
+          "visa sponsorship"
+        ],
+        "answer": "no"
+      },
+      {
+        "keywords": [
+          "background check"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "background verification"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "drug test"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "drug screen"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "willing",
+          "travel"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "comfortable",
+          "travel"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "shift"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "rotational"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "comfortable",
+          "remote"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "fluent",
+          "english"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "proficient",
+          "english"
+        ],
+        "answer": "yes"
+      },
+      {
+        "keywords": [
+          "english"
+        ],
+        "answer": "yes"
+      }
+    ]
+  }
+}

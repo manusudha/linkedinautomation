@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# LinkedIn login session (contains auth cookies) — NEVER commit
+.browser-session/
+
+# Personal config, resume and application history
+config.json
+*.pdf
+applications.csv
+
+# Debug dumps (contain page content from your logged-in account)
+debug-*.html
+debug-*.png
+debug-*.json
+
+# Local tooling / binaries
+*.exe
+.github/modernize/
+.env
+Claude setup.exe

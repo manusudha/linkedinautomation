@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-apply-bot",
+  "version": "0.1.0",
+  "description": "Personal LinkedIn Easy Apply automation starter (Playwright + Node.js)",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "login": "node login.js"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0",
+    "csv-stringify": "^6.5.0"
+  }
+}
